@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a student with experience in back-end and mobile development. I have basic knowledge of JavaScript and have worked on projects using React. I am also familiar with Java, and I enjoy designing UI/UX. I have used React Native to build my own projects and explore mobile development.<br><br>Currently, I am studying Java, Spring Boot, and Maven to deepen my back-end skills and work more confidently with databases.
+I am a student with experience in back-end and mobile development. I have basic knowledge of JavaScript and have worked on projects using React. I have used React Native to build my own projects and explore mobile development.<br><br>Currently, I am studying Java, Spring Boot, and Maven to deepen my back-end skills and work more confidently with databases.
 
 
 ## 🌐 Socials:
